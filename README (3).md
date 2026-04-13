@@ -18,7 +18,7 @@ The images below provide a visual preview of each page.
 
 ### 🏠 1. Home Page  
 
-![Home Page Preview](/Home Page.jpeg)
+![Home Page Preview](/Home%20Page.jpeg)
 
 The **Home Page** acts as a central navigation hub, allowing users to move between:
 - Branch Analysis  
@@ -30,7 +30,7 @@ The **Home Page** acts as a central navigation hub, allowing users to move betwe
 
 ### 🏦 2. Branch Analysis Page  
 
-![Branch Analysis Preview](/Branch_Analysis.png)
+![Branch Analysis Preview](/Branch%20Analysis.png)
 
 The **Branch Analysis Page** evaluates banking performance across regions, cities, and branches.
 
@@ -46,7 +46,7 @@ The **Branch Analysis Page** evaluates banking performance across regions, citie
 
 ### 📦 3. Product Analysis Page  
 
-![Product Analysis Preview](/Product_Analysis.png)
+![Product Analysis Preview](/Product%20Analysis.png)
 
 The **Product Analysis Page** focuses on product performance and customer adoption trends.
 
@@ -63,7 +63,7 @@ This page helps identify **top-performing products** and usage patterns.
 
 ### 🛡️ 4. Insurance Analysis Page  
 
-![Insurance Analysis Preview](/Insurance_Analysis.png)
+![Insurance Analysis Preview](/Insurance%20Analysis.png)
 
 The **Insurance Analysis Page** evaluates insurance portfolio performance and claim behavior.
 
@@ -80,7 +80,7 @@ The **Insurance Analysis Page** evaluates insurance portfolio performance and cl
 
 ### ℹ️ 5. Information Page  
 
-![Info Page Preview](/Info_Page.png)
+![Info Page Preview](/Info%20Page.png)
 
 The **Information Page** provides documentation on:
 - Data sources used  
@@ -92,7 +92,7 @@ The **Information Page** provides documentation on:
 
 ### 🏦 6. Drill Through page   
 
-![Drill Through Preview](/drill_through.png)
+![Drill Through Preview](/drill%20through.png)
 
 The **Drill Through page** evaluates banking performance across regions, cities, and branches.
 
