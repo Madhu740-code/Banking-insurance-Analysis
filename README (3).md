@@ -80,7 +80,7 @@ The **Insurance Analysis Page** evaluates insurance portfolio performance and cl
 
 ### ℹ️ 5. Information Page  
 
-![Info Page Preview](/Info%20Page.png)
+![Info Page Preview](/Info%20page.png)
 
 The **Information Page** provides documentation on:
 - Data sources used  
@@ -92,7 +92,7 @@ The **Information Page** provides documentation on:
 
 ### 🏦 6. Drill Through page   
 
-![Drill Through Preview](/drill%20through.png)
+![Drill Through Preview](/drill%20through%20.png)
 
 The **Drill Through page** evaluates banking performance across regions, cities, and branches.
 
